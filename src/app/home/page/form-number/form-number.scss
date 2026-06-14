@@ -1,0 +1,25 @@
+.page {
+  display: table-caption;
+  width: 18rem;
+  .form-container {
+    .ever-form {
+      width: 100%;
+      .fm {
+        width: 100%;
+        direction: ltr;
+        margin-bottom: 0.8rem;
+        .err {
+          margin-bottom: 0.8rem;
+        }
+      }
+      .bt-container {
+        display: flex;
+        justify-content: center;
+        button {
+          width: 7rem;
+          height: 3rem;
+        }
+      }
+    }
+  }
+}

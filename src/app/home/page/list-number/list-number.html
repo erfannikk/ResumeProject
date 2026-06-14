@@ -1,0 +1,30 @@
+@if (isShowList) {
+  <div class="page">
+    <div class="list-container">
+      <h2>لیست مخاطبین</h2>
+
+      @if (contacts().length > 0) {
+        <mat-table [dataSource]="contacts()" class="ever-tab mat-elevation-z8">
+          <ng-container matColumnDef="name">
+            <mat-header-cell *matHeaderCellDef> نام و نام خانوادگی </mat-header-cell>
+            <mat-cell *matCellDef="let contact"> {{ contact.name }} </mat-cell>
+          </ng-container>
+
+          <ng-container matColumnDef="phone">
+            <mat-header-cell *matHeaderCellDef> شماره موبایل </mat-header-cell>
+            <mat-cell *matCellDef="let contact"> {{ contact.phone }} </mat-cell>
+          </ng-container>
+
+          <mat-header-row class="tab" *matHeaderRowDef="displayedColumns"></mat-header-row>
+          <mat-row *matRowDef="let row; columns: displayedColumns"></mat-row>
+        </mat-table>
+      } @else {
+        <mat-card class="empty-state">
+          <mat-card-content>
+            <p>هنوز هیچ مخاطبی ثبت نشده است.</p>
+          </mat-card-content>
+        </mat-card>
+      }
+    </div>
+  </div>
+}

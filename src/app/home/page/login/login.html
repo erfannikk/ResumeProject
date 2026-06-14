@@ -1,0 +1,47 @@
+<div class="page">
+  <div class="title">
+    <div class="text-center">
+      <h2>ورود به سیستم</h2>
+    </div>
+
+    <form [formGroup]="loginForm" (ngSubmit)="Show()">
+      <div class="form-section">
+        <div class="ever-inp">
+          <label for="username">نام کاربری</label>
+          <input
+            id="username"
+            type="text"
+            formControlName="username"
+            [class.border-red-500]="
+              loginForm.get('username')?.touched && loginForm.get('username')?.invalid
+            "
+          />
+
+          @if (loginForm.get('username')?.touched && loginForm.get('username')?.invalid) {
+            <div class="error">لطفا نام کاربری را وارد کنید</div>
+          }
+        </div>
+
+        <div class="ever-inp">
+          <label for="password">رمز عبور</label>
+          <input
+            id="password"
+            type="password"
+            formControlName="password"
+            [class.border-red-500]="
+              loginForm.get('password')?.touched && loginForm.get('password')?.invalid
+            "
+          />
+
+          @if (loginForm.get('password')?.touched && loginForm.get('password')?.invalid) {
+            <div class="error">لطفا رمز عبور را وارد کنید</div>
+          }
+        </div>
+      </div>
+
+      <div>
+        <button type="submit">ورود</button>
+      </div>
+    </form>
+  </div>
+</div>

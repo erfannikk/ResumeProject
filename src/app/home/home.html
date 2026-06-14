@@ -1,0 +1,19 @@
+<div class="page">
+  <nav>
+    <app-header (menuClick)="toggleSidebar()"> </app-header>
+  </nav>
+  <section>
+    <app-sidebar [isOpen]="isSidebarOpen()" (componentSelected)="showComponent($event)">
+    </app-sidebar>
+    <div class="numbers">
+      @switch (activeComponent) {
+        @case ('list') {
+          <app-list-number class="ever-list" [isShowList]="true"></app-list-number>
+        }
+        @case ('form') {
+          <app-form-number [isShowForm]="true"></app-form-number>
+        }
+      }
+    </div>
+  </section>
+</div>

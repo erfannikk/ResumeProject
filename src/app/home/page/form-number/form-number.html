@@ -1,0 +1,42 @@
+@if (isShowForm) {
+  <div class="page">
+    <div class="form-container">
+      <h2>افزودن مخاطب جدید</h2>
+
+      <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="ever-form">
+        <mat-form-field appearance="outline" class="fm full-width">
+          <mat-label class="title"> Name </mat-label>
+          <input matInput class="int" formControlName="name" />
+          @if (contactForm.get('name')?.hasError('required')) {
+            <mat-error class="err"> Please enter name </mat-error>
+          }
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="fm full-width">
+          <mat-label class="title"> Number Phone </mat-label>
+          <input
+            matInput
+            class="int"
+            formControlName="phone"
+            placeholder="example : 09184578476"
+            maxlength="11"
+          />
+          @if (contactForm.get('phone')?.hasError('required')) {
+            <mat-error class="err"> Please enter number phone </mat-error>
+          }
+        </mat-form-field>
+        <div class="bt-container">
+          <button
+            mat-raised-button
+            class="bt"
+            color="primary"
+            type="submit"
+            [disabled]="contactForm.invalid"
+          >
+            Send
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+}

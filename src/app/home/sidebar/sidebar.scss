@@ -1,0 +1,35 @@
+.page {
+  width: 100%;
+  padding: 1.5rem;
+  background-color: #9991;
+  box-shadow: -5px 0px 9px rgba(0, 0, 0, 0.1);
+  .save {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    margin-bottom: 0.7rem;
+    button {
+      border: none;
+      background-color: transparent;
+      width: 100%;
+      padding: 0;
+      cursor: pointer;
+    }
+  }
+  .list {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+
+    button {
+      cursor: pointer;
+      border: none;
+      background-color: transparent;
+      width: 100%;
+      padding: 0;
+    }
+  }
+  button {
+    font-family: IRANSansX, 'Helvetica Neue', sans-serif !important;
+  }
+}

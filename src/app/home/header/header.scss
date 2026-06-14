@@ -1,0 +1,32 @@
+.page {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 65%;
+  background-color: #9991;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  .left {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    .pic {
+      img {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 50%;
+      }
+    }
+    .name {
+      h2 {
+        font-size: 23px;
+        font-weight: 300;
+      }
+    }
+  }
+  .right {
+    button {
+      border: none;
+      background-color: transparent;
+    }
+  }
+}
